@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Tailwind v4: enable class-based dark mode (default is prefers-color-scheme only) */
+@custom-variant dark (&:where(.dark, .dark *));
